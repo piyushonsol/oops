@@ -29,7 +29,7 @@ A Closer Look at new:
 classname class-var = new classname ( );
 Here, class-var is a variable of the class type being created. The classname is the name of the class that is being
 instantiated. The class name followed by parentheses specifies the constructor for the class. A constructor defines
-what occurs when an object of a class is created.
+what occurs when an object of a class is created.Constructor is a special function which runs when we create an object and it allocates some variables.
 
 You might be wondering why you do not need to use new for such things as integers or characters.
 The answer is that Java’s primitive types are not implemented as objects.
